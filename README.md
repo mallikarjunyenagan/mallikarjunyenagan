@@ -8,7 +8,7 @@ I have over 8 years of professional experience. I have experience working in cor
 
 *   🌍  I'm based in India
 *   ✉️  You can contact me at [mallikarjunyenagandhula@gmail.com](mailto:mallikarjunyenagandhula@gmail.com)
-*   🧠  I'm learning Azure, AWS, Apache kafka, Kuberbetes, CI&CD
+*   🧠  I'm learning Azure, AWS, Apache kafka, Kuberbetes, CI&CD, Google ADK, Langraph
 *   🤝  I'm open to collaborating on open source projects
 <p align="left">
                                 <a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a>
